@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Amplify Deploy Test</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>🚀 Amplify Deploy Test</h1>
+    <p class="subtitle">If you can see this page, your deployment worked.</p>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2>Deployment info</h2>
+      <ul>
+        <li><strong>Version:</strong> <span id="version">v1.0.0</span></li>
+        <li><strong>Loaded at:</strong> <span id="loaded-at">—</span></li>
+        <li><strong>Host:</strong> <span id="host">—</span></li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>JavaScript check</h2>
+      <p>Clicks: <span id="count">0</span></p>
+      <button id="click-btn">Click me</button>
+      <button id="theme-btn" class="secondary">Toggle theme</button>
+    </section>
+
+    <section class="card">
+      <h2>To-do list</h2>
+      <form id="todo-form">
+        <input id="todo-input" type="text" placeholder="Add a task…" required />
+        <button type="submit">Add</button>
+      </form>
+      <ul id="todo-list"></ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>Sample static site · HTML + CSS + JS</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
